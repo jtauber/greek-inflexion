@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "edc8e2b47a31954f6c338cd1504307b35a479df74562d41aa16031dd044d5a29"
+            "sha256": "98dbdcd2382bf2beaab7d86637b6a76753f6f077bbba2efc871b040e2dff9862"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -42,7 +42,7 @@
         },
         "inflexion": {
             "editable": true,
-            "git": "git://github.com/jtauber/inflexion.git",
+            "git": "https://github.com/jtauber/inflexion.git",
             "ref": "939e356f667054ce985fc87cb8bd91c055e6629a"
         },
         "lxml": {

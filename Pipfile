@@ -8,7 +8,7 @@ flake8 = "*"
 
 [packages]
 greek-accentuation = "*"
-inflexion = {editable = true,git = "git://github.com/jtauber/inflexion.git",ref = "939e356f667054ce985fc87cb8bd91c055e6629a"}
+inflexion = {editable = true,git = "https://github.com/jtauber/inflexion.git",ref = "939e356f667054ce985fc87cb8bd91c055e6629a"}
 pyuca = "*"
 py-sblgnt = "*"
 greek-utils = "*"

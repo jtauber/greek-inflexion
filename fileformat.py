@@ -80,6 +80,7 @@ def load_lexicon(lexicon_file, pre_processor=lambda x: x):
         "6+": "API",
         "7-": "FP",
         "8-": "Z[MP]",
+        "noun": "",
         "M": "..M",
         "F": "..F",
         "N": "..N",
